@@ -1,3 +1,3 @@
-## Banco de Dados
+# Banco de Dados
 
-# Neste projeto foi usado PostgreSQL.
+## Neste projeto foi usado PostgreSQL.
