@@ -8,7 +8,7 @@ Abaixo temos a tela de Loguin, tela de seleção da carreira desejada, tela para
 
 # Figma
 
-![Figma](https://github.com/Hackatona-AGES-2023/Pokebinis/assets/112987626/9135d638-487b-4137-b2d6-6fb39bf6ebac)
+![Figma](https://github.com/Hackatona-AGES-2023/Pokebinis/assets/112987626/17ce716e-0e7b-4290-9238-15f75be7daec)
 
 # Cores
 
