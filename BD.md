@@ -1,6 +1,8 @@
 # Banco de Dados
-
  Neste projeto foi usado PostgreSQL.
+
+## Deploy
+Utilizamos o serviço RDS para hosting e deploy do BD
 
 # Modelagem de Banco
 
