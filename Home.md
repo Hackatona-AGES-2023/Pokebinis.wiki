@@ -8,10 +8,16 @@ Equipe
 
 
 
-Nomes
+Nomes:
+
 Arthur Kunzler 
+
 Eduardo Ballico
+
 Giovane Bianchi Milani
+
 Matheus Melo da Silva
+
 Pedro Carlucci
+
 Vinicius Rech Boff
