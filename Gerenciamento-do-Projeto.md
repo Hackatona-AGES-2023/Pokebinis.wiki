@@ -4,13 +4,13 @@ Esta aba da Wiki é dedicada aos processos de gerenciamento de projeto que a equ
 
 # User Stories
 
-- US01
+- US01: 
 Eu, como usuário, gostaria de definir a minha carreira.
-- US02
+- US02: 
 Eu, como usuário, gostaria de definir se quero ou não aprender cada conteúdo recomendado pela plataforma.
-- US03
+- US03: 
 Eu, como usuário, gostaria de acessar a trilha gerada para que eu possa acessar os conteúdos
-- US04
+- US04: 
 Eu, como usuário, quero poder aprovar a trilha gerada, para que ela fique salva no meu usuário.
-- US05
+- US05: 
 Eu, como usuário, gostaria de avaliar negativamente a trilha gerada para que ela fosse refeita.
