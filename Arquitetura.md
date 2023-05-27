@@ -8,8 +8,6 @@ Esta seção irá abordar a arquitetura selecionada para o Backend e Frontend, a
 # Tecnologia
 Para o FrontEnd, a equipe decidiu utilizar React pelo meior conhecimento da equipe, juntamente com o TypeScript, que permitiu uma melhor organização do código. 
 
-# Deploy
-
 ## Frontend
 
 # Tecnologia
