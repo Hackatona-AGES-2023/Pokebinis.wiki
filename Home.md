@@ -1,1 +1,10 @@
-![]("C:\Users\mtsme\Downloads\Frame 3.jpg")
+
+
+
+Bem vindo a Wiki do Pokebinis
+
+Equipe
+
+
+
+Nomes
