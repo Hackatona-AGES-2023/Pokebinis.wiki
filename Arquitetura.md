@@ -10,9 +10,9 @@ Nas seções abaixo será ensinado a instalação do Git em sua máquina de acor
 
 # Download
 Faça o download e instale o Git a partir deste [link](https://git-scm.com/downloads), selecionando seu sistema operacional.
-Ao final da instalação, abra o Git Bash (caso esteja usando Windows) ou um terminal, e digite git –version. Ao retornar a versão do Git, significa que a instalação foi bem sucedida.
+Ao final da instalação, abra o Git Bash (caso esteja usando Windows) ou um terminal, e digite `git –version`. Ao retornar a versão do Git, significa que a instalação foi bem sucedida.
 
-Nota: Usuários de Linux e Mac já possuem o Git nativamente. Para verificar, abra um terminal e digite git –version. Caso retorne a versão do Git, significa que o mesmo está devidamente instalado em sua máquina.
+Nota: Usuários de Linux e Mac já possuem o Git nativamente. Para verificar, abra um terminal e digite `git –version`. Caso retorne a versão do Git, significa que o mesmo está devidamente instalado em sua máquina.
 
 
 ## Configuração Git e GitLab
@@ -21,11 +21,11 @@ Abaixo será ensinado algumas configurações iniciais do Git.
 # Configurações Iniciais
 Caso esteja utilizando o Git pela primeira vez, rode os comandos abaixo para configurar, respectivamente, seu nome e seu email. Substitua os valores entre aspas pelos seus dados.
 
-git config --global user.name "YOUR_FULL_NAME"
+`git config --global user.name "YOUR_FULL_NAME"`
 
 
 
-git config --global user.email "YOUR_EMAIL"
+`git config --global user.email "YOUR_EMAIL"`
 
 
 
@@ -33,26 +33,26 @@ git config --global user.email "YOUR_EMAIL"
 ## Git Branching Model
 Utilizaremos o [modelo de gestão de branches tradicional](https://nvie.com/posts/a-successful-git-branching-model/), realizando algumas adaptações baseadas no Trunked Based Development. As alterações que faremos são:
 
-Não utilizaremos branches de hotfix/*, visto que na AGES não há situações onde um ajuste do produto entregue será integrado antes do final da sprint corrente;
-Integração da branch de release/* com a branch de develop/*, com o propósito de unificar suas funcionalidades;
-Substituição da branch de feature por um modelo voltado a tarefa, reduzindo seu ciclo de vida e seu número de commits. Esta branch será deletada após o merge.
+Não utilizaremos branches de `hotfix/*`, visto que na AGES não há situações onde um ajuste do produto entregue será integrado antes do final da sprint corrente;
+Integração da branch de `release/*` com a branch de `develop/*`, com o propósito de unificar suas funcionalidades;
+Substituição da branch de `feature` por um modelo voltado a tarefa, reduzindo seu ciclo de vida e seu número de commits. Esta branch será deletada após o merge.
 
 O desenvolvimento nos repositórios frontend e backend deverá seguir o fluxo descrito abaixo:
 
-Uma branch master com o código atualmente em produção;
-Uma branch develop com o código em desenvolvimento, com funcionalidades finalizadas mas ainda em fase de testes para validação. Esta sempre será a branch mais atualizada;
-*feature branches para tasks relacionadas às user stories a serem desenvolvidas. Uma branch de task deve ser nomeada com o número único da task, seguida da breve descrição da task (por exemplo, feature/t01-login ou feature/t05-dropdown-list-login);
-Quando uma feature é finalizada, um PR da branch feature/ relacionada é aberto com destino à branch develop.
+Uma branch `master` com o código atualmente em produção;
+Uma branch `develop` com o código em desenvolvimento, com funcionalidades finalizadas mas ainda em fase de testes para validação. Esta sempre será a branch mais atualizada;
+*feature branches para tasks relacionadas às user stories a serem desenvolvidas. Uma branch de task deve ser nomeada com o número único da task, seguida da breve descrição da task (por exemplo, `feature/t01-login` ou `feature/t05-dropdown-list-login`);
+Quando uma feature é finalizada, um PR da branch `feature/` relacionada é aberto com destino à branch `develop`.
 
-O código da develop é integrado com a master ao final da sprint, após validação dos stakeholders do que foi desenvolvido.
+O código da `develop` é integrado com a `master` ao final da sprint, após validação dos stakeholders do que foi desenvolvido.
 Dessa forma, o fluxo usual de trabalho é o seguinte:
 
-Antes de iniciar o desenvolvimento de uma task, fazer checkout para a branch develop e pegar as últimas atualizações (pull);
-Criar uma branch para a task com o ID da task (feature/tXX-YYYYY);
-"Enviar" a branch para o remoto (git push -u origin feature/tXX-YYYYY);
-Desenvolver, commitar mudanças e atualizar o remoto (push);
+Antes de iniciar o desenvolvimento de uma task, fazer checkout para a branch `develop` e pegar as últimas atualizações (`pull`);
+Criar uma branch para a task com o ID da task (`feature/tXX-YYYYY`);
+"Enviar" a branch para o remoto (`git push -u origin feature/tXX-YYYYY`);
+Desenvolver, commitar mudanças e atualizar o remoto (`push`);
 Voltar para o item 4 até finalizar a task;
-Abrir um PR com destino à branch develop;
+Abrir um PR com destino à branch `develop`;
 Mover o card da task no Trello para a lista Code Review e avisar no Discord (canal #code-review) que a task está pronta para review;
 
 
@@ -86,7 +86,7 @@ Efetue o clone do repositorio da Wiki via HTTPS e abra o projeto com um editor d
 # Passo 2: Criando uma branch nova
 A partir da branch main, crie uma nova branch seguindo o comando abaixo:
 
-git checkout -b seuPrimeiroNome-handson
+`git checkout -b seuPrimeiroNome-handson`
 
 
 
@@ -96,15 +96,15 @@ Abra o arquivo README.md e atualize a tabela de membros com seu nome e seu níve
 # Passo 4: Commit em suas mudanças
 Efetue o commit das suas mudanças rodando os comandos abaixo
 
-git add .
-git commit -m “Add my name to the table”
+`git add .`
+`git commit -m “Add my name to the table”`
 
 
 
 # Passo 5: Submetendo um pull request
 Após efetuar o commit, rode o comando abaixo para enviar suas modificações para o repositório remoto:
 
-git push origin seuPrimeiroNome-handson
+`git push origin seuPrimeiroNome-handson`
 
 
 
