@@ -6,7 +6,7 @@ Bem vindo a Wiki do Pokebinis
 
 Equipe
 
-
+![equipe](https://github.com/Hackatona-AGES-2023/Pokebinis/assets/112987626/ae95de23-8d10-43f0-8b70-b67ba815171d)
 
 Nomes:
 
