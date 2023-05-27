@@ -3,52 +3,6 @@
 # Descrição
 Esta seção irá abordar a arquitetura selecionada para o Backend e Frontend, além dos dados relativos ao deploy.
 
-# Sumário
-
-
-[Arquitetura do Sistema](https://github.com/Hackatona-AGES-2023/Pokebinis/wiki/_new#arquitetura-do-sistema)
-
-[Descrição](https://github.com/Hackatona-AGES-2023/Pokebinis/wiki/_new#descri%C3%A7%C3%A3o)
-[Sumário](https://github.com/Hackatona-AGES-2023/Pokebinis/wiki/_new#sum%C3%A1rio)
-
-[GitFlow](https://github.com/Hackatona-AGES-2023/Pokebinis/wiki/_new#gitflow)
-
-[Instalação do Git](https://github.com/Hackatona-AGES-2023/Pokebinis/wiki/_new#instala%C3%A7%C3%A3o-do-git)
-[Git Branching Model](https://github.com/Hackatona-AGES-2023/Pokebinis/wiki/_new#git-branching-model)
-[Padrões de Commit](https://github.com/Hackatona-AGES-2023/Pokebinis/wiki/_new#padr%C3%B5es-de-commit)
-[Code Review](https://github.com/Hackatona-AGES-2023/Pokebinis/wiki/_new#code-review)
-[Git Hands On](https://github.com/Hackatona-AGES-2023/Pokebinis/wiki/_new#git-hands-on)
-
-
-[Arquitetura Geral da Aplicação](https://github.com/Hackatona-AGES-2023/Pokebinis/wiki/_new#arquitetura-geral-da-aplica%C3%A7%C3%A3o)
-
-[Deploy](https://github.com/Hackatona-AGES-2023/Pokebinis/wiki/_new#deploy)
-
-[Recipes API](https://github.com/Hackatona-AGES-2023/Pokebinis/wiki/_new#recipes-api)
-[Diagrama de Deploy](https://github.com/Hackatona-AGES-2023/Pokebinis/wiki/_new#diagrama-de-deploy)
-
-
-
-[Backend](https://github.com/Hackatona-AGES-2023/Pokebinis/wiki/_new#backend)
-
-[Definições de Tecnologias](https://github.com/Hackatona-AGES-2023/Pokebinis/wiki/_new#back-end-def-tec)
-[Módulos do Sistema](https://github.com/Hackatona-AGES-2023/Pokebinis/wiki/_new#back-end-mods-sis)
-[Diagrama de Fluxo](https://github.com/Hackatona-AGES-2023/Pokebinis/wiki/_new#diagrama-de-fluxo)
-
-
-
-[Frontend](https://github.com/Hackatona-AGES-2023/Pokebinis/wiki/_new#frontend)
-
-[Definições de Tecnologias](https://github.com/Hackatona-AGES-2023/Pokebinis/wiki/_new#front-end-def-tec)
-[Módulos do Sistema](https://github.com/Hackatona-AGES-2023/Pokebinis/wiki/_new#front-end-mods-sis)
-[Diagramas de Componentes](https://github.com/Hackatona-AGES-2023/Pokebinis/wiki/_new#diagramas-de-componentes)
-[Diagrama do Sistema](https://github.com/Hackatona-AGES-2023/Pokebinis/wiki/_new#diagrama-do-sistema)
-
-
-
-
-
-
 ## GitFlow
 Nas seções abaixo será ensinado a instalação do Git em sua máquina de acordo com seu sistema operacional. Também, iremos discorrer a respeito do Gitflow adotado para o projeto e seu fluxo de desenvolvimento.
 
