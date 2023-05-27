@@ -113,3 +113,11 @@ Nota: Provavelmente, ao efetuar o push, o GitLab irá requisitar suas credenciai
 Após efetuar, vá no painel do GitLab, procure pelo repositório Ficai-4.0 Wiki e, no menu lateral procure por Merge Request. Na opção “Select source branch” selecione a branch que você criou e clique em “Compare branches and continue”.
 Dentro do merge request, mantenha as informações padrão, porém, na opção Reviewer, marque um dos AGES III para fazer a revisão. Após isso, clique em “Create merge request” e aguarde a aprovação.
 Com este fluxo completo e bem sucedido, significa que seu ambiente está devidamente configurado para utilizar os repositórios do FICAI 4.0.
+
+## Definições de Tecnologia
+
+- Python
+- TypeScript
+- React
+- PostgreSQL
+
